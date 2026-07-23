@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1E5D73" />
+    <title>ABC Pty Ltd | Premium Rugs & Collections</title>
+    <meta name="description" content="Browse our curated collection of premium rugs. From budget-friendly to luxury Persian designs. All types of rugs available." />
+    <meta name="keywords" content="rugs, Persian rugs, modern rugs, rug collection, buy rugs online" />
+    <meta property="og:title" content="ABC Pty Ltd | Premium Rugs" />
+    <meta property="og:description" content="Discover our handpicked collection of rugs for every home and budget." />
+    <meta property="og:type" content="business.business" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://js.stripe.com/v3/"></script>
+    <script>
+      document.documentElement.style.scrollBehavior = 'smooth';
+    </script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <img src="assets/logo.svg" alt="ABC Pty Ltd logo" />
+        <span>
+          <strong>ABC Pty Ltd</strong>
+          <small>Premium Rugs</small>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="#catalog">Shop Rugs</a>
+        <a href="#about">About</a>
+        <a href="#order" class="cart-link">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Handpicked Rugs for Every Home</p>
+          <h1>Discover our collection of premium rugs.</h1>
+          <p>
+            From budget-friendly everyday pieces to luxury Persian designs, we curate the finest rugs for every style and budget. Explore our catalog and find the perfect rug for your space.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">Browse Our Collection</a>
+            <a class="btn btn-secondary" href="#order">Place an Order</a>
+          </div>
+          <ul class="hero-points">
+            <li>All types of rugs—affordable to premium</li>
+            <li>Handpicked quality &amp; authentic designs</li>
+            <li>Fast shipping &amp; secure ordering</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <p class="badge">Premium Collection</p>
+          <h3>Curated for You</h3>
+          <p>
+            Browse our extensive selection of rugs. Every piece is chosen for quality, design, and value.
+          </p>
+          <ul>
+            <li>Persian &amp; Oriental rugs</li>
+            <li>Modern &amp; contemporary designs</li>
+            <li>Budget-friendly options</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog">
+        <div class="section-head">
+          <p class="eyebrow">Our Rug Collection</p>
+          <h2>Explore our handpicked selection.</h2>
+          <p>
+            Browse through our curated collection of rugs in various styles, sizes, and price ranges.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="assets/erfan-banaei-p00r5JmTMpY-unsplash.jpg" alt="Luxury Persian rug" loading="lazy" />
+            <h3>Persian Heritage Rug</h3>
+            <p class="price">AUD $1,200 - $2,500</p>
+            <p>Authentic handwoven Persian rug with intricate traditional patterns. Premium quality for discerning collectors.</p>
+            <div class="product-actions">
+              <input type="number" class="qty-input" value="1" min="1" data-product="persian" />
+              <button class="btn btn-small add-to-cart" data-product="persian" data-name="Persian Heritage Rug" data-price="1850">Add to Cart</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="assets/minh-pham-OtXADkUh3-I-unsplash.jpg" alt="Modern contemporary rug" loading="lazy" />
+            <h3>Modern Contemporary Rug</h3>
+            <p class="price">AUD $400 - $800</p>
+            <p>Sleek contemporary design with vibrant colors. Perfect for modern living spaces and apartments.</p>
+            <div class="product-actions">
+              <input type="number" class="qty-input" value="1" min="1" data-product="modern" />
+              <button class="btn btn-small add-to-cart" data-product="modern" data-name="Modern Contemporary Rug" data-price="600">Add to Cart</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="assets/spacejoy-YqFz7UMm8qE-unsplash.jpg" alt="Bohemian-style rug" loading="lazy" />
+            <h3>Bohemian Collection</h3>
+            <p class="price">AUD $300 - $700</p>
+            <p>Eclectic bohemian patterns with warm earth tones. Great for creating cozy, artistic interiors.</p>
+            <div class="product-actions">
+              <input type="number" class="qty-input" value="1" min="1" data-product="bohemian" />
+              <button class="btn btn-small add-to-cart" data-product="bohemian" data-name="Bohemian Collection" data-price="500">Add to Cart</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="assets/robert-sciberras-kMN2AAoouuM-unsplash.jpg" alt="Budget-friendly area rug" loading="lazy" />
+            <h3>Budget-Friendly Classic</h3>
+            <p class="price">AUD $150 - $400</p>
+            <p>Affordable, durable rugs perfect for everyday use. Excellent value without compromising quality.</p>
+            <div class="product-actions">
+              <input type="number" class="qty-input" value="1" min="1" data-product="budget" />
+              <button class="btn btn-small add-to-cart" data-product="budget" data-name="Budget-Friendly Classic" data-price="275">Add to Cart</button>
+            </div>
+          </article>
+          <article class="product-card custom-rug-card">
+            <div class="custom-rug-placeholder">
+              ✨
+            </div>
+            <h3>Design Your Own</h3>
+            <p class="price">Custom Pricing</p>
+            <p>Can't find what you're looking for? Create a custom rug with your specifications.</p>
+            <button class="btn btn-small btn-accent" id="customRugBtn">Customize Rug</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="about-copy">
+          <p class="eyebrow">About Our Collection</p>
+          <h2>Your trusted source for premium rugs.</h2>
+          <p>
+            ABC Pty Ltd specializes in curating the finest rugs from around the world. Whether you're looking for an affordable everyday rug or a luxury Persian masterpiece, we have something for every home and budget.
+          </p>
+          <p>
+            Our carefully selected collection spans traditional Oriental designs, modern contemporary styles, and bohemian patterns. Each rug is chosen for its quality, craftsmanship, and authentic beauty. We believe every home deserves a beautiful rug, regardless of budget.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>What We Offer</h3>
+          <ul>
+            <li>All types of rugs—budget to premium</li>
+            <li>Authentic &amp; handpicked designs</li>
+            <li>Multiple size options available</li>
+            <li>Expert advice &amp; personalized assistance</li>
+            <li>Secure ordering &amp; fast shipping</li>
+          </ul>
+        </div>
+
+        <div class="service-sidebar" id="serviceSidebar">
+          <div class="service-callout">
+            <a class="callout-btn" href="#enquiry">Book Now</a>
+          </div>
+          <h3>Additional Services</h3>
+          <div class="service-grid-wide">
+            <div class="service-block">
+              <h4>Cleaning Services</h4>
+              <ul>
+                <li>House Cleaning</li>
+                <li>Office Cleaning</li>
+                <li>Carpet Steam Cleaning</li>
+                <li>Rug Cleaning</li>
+                <li>End-of-Lease Cleaning</li>
+              </ul>
+            </div>
+            <div class="service-block">
+              <h4>Carpet Installation</h4>
+              <ul>
+                <li>Wall-to-wall carpet fitting</li>
+                <li>Carpet replacement</li>
+                <li>Underlay installation</li>
+                <li>Measuring &amp; consultation</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#enquiry" class="cleaning-btn">Request Service</a>
+        </div>
+      </section>
+
+      <section id="order" class="checkout">
+        <div class="checkout-copy">
+          <p class="eyebrow">Secure Checkout</p>
+          <h2>Complete your order.</h2>
+          <p>Review your items, select delivery method, and proceed to payment.</p>
+        </div>
+
+        <div class="checkout-container">
+          <div class="cart-summary">
+            <h3>Order Summary</h3>
+            <div class="cart-items-list" id="cartItemsList">
+              <p style="color: var(--muted); padding: 1rem 0;">Your cart is empty</p>
+            </div>
+            <div class="cart-totals">
+              <div class="total-row">
+                <span>Subtotal:</span>
+                <span id="subtotal">AUD $0.00</span>
+              </div>
+              <div class="total-row">
+                <span>Delivery:</span>
+                <span id="deliveryFee">AUD $0.00</span>
+              </div>
+              <div class="total-row total">
+                <span>Total:</span>
+                <span id="total">AUD $0.00</span>
+              </div>
+            </div>
+            <a href="#catalog" class="btn btn-secondary" style="width: 100%; text-align: center;">← Continue Shopping</a>
+          </div>
+
+          <form class="checkout-form" id="checkoutForm" novalidate>
+            <fieldset>
+              <legend>Delivery Method</legend>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="delivery" value="standard" checked />
+                  <span class="radio-text">
+                    <strong>Standard Delivery</strong>
+                    <small>5-7 business days</small>
+                    <span class="delivery-price">AUD $15.00</span>
+                  </span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="delivery" value="express" />
+                  <span class="radio-text">
+                    <strong>Express Delivery</strong>
+                    <small>1-2 business days</small>
+                    <span class="delivery-price">AUD $35.00</span>
+                  </span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="delivery" value="pickup" />
+                  <span class="radio-text">
+                    <strong>Store Pickup</strong>
+                    <small>Ready within 24 hours</small>
+                    <span class="delivery-price">FREE</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Shipping Details</legend>
+              <label>
+                Full Name
+                <input type="text" name="fullname" placeholder="John Doe" required />
+              </label>
+              <label>
+                Email Address
+                <input type="email" name="email" placeholder="john@example.com" required />
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="phone" placeholder="+61 400 000 000" required />
+              </label>
+              <label>
+                Street Address
+                <input type="text" name="address" placeholder="123 Main Street" required />
+              </label>
+              <div class="form-row">
+                <label>
+                  Suburb/City
+                  <input type="text" name="suburb" placeholder="Sydney" required />
+                </label>
+                <label>
+                  State
+                  <input type="text" name="state" placeholder="NSW" required />
+                </label>
+              </div>
+              <label>
+                Postcode
+                <input type="text" name="postcode" placeholder="2000" required />
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Payment Method</legend>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="payment" value="card" checked />
+                  <span class="radio-text">
+                    <strong>Credit / Debit Card</strong>
+                    <small>Powered by Stripe - secure &amp; encrypted</small>
+                  </span>
+                </label>
+              </div>
+              <div id="card-element" style="border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: #fcfaf6; margin-top: 1rem;"></div>
+              <div id="card-errors" style="color: var(--error); margin-top: 0.5rem; display: none;"></div>
+            </fieldset>
+
+            <button class="btn btn-primary" type="submit" style="width: 100%;">Pay <span id="payAmount">AUD $0.00</span></button>
+            <div class="form-message" id="checkoutMessage"></div>
+            <p class="security-note">🔒 Your payment information is encrypted and secure.</p>
+          </form>
+        </div>
+      </section>
+
+      <section id="enquiry" class="enquiry">
+        <div class="section-head">
+          <p class="eyebrow">General Enquiry</p>
+          <h2>Questions before you order?</h2>
+          <p>Ask us about styles, sizes, materials, delivery, or custom rug requests.</p>
+        </div>
+
+        <form class="enquiry-form" id="generalEnquiryForm" novalidate>
+          <label>
+            Your Name
+            <input type="text" name="name" placeholder="Full name" required />
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="your@email.com" required />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" name="phone" placeholder="+61 400 000 000" />
+          </label>
+          <label>
+            What do you want to ask about?
+            <select name="subject" required>
+              <option value="">Select a topic</option>
+              <option value="product">Product question</option>
+              <option value="custom">Custom rug request</option>
+              <option value="delivery">Delivery / pickup</option>
+              <option value="pricing">Pricing</option>
+              <option value="other">Other</option>
+            </select>
+          </label>
+          <label>
+            Your Message
+            <textarea name="message" rows="5" placeholder="Tell us what you're looking for..." required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Enquiry</button>
+          <div class="form-message" id="enquiryMessage"></div>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      // Improved attention trigger for the services panel
+      (function(){
+        const sidebar = document.getElementById('serviceSidebar');
+        if(!sidebar) return;
+
+        function triggerPop() {
+          // restart animation by forcing reflow
+          sidebar.classList.remove('pop');
+          console.log('serviceSidebar: triggerPop');
+          void sidebar.offsetWidth;
+          sidebar.classList.add('pop');
+          // remove pop after animation so it can re-trigger
+          setTimeout(()=> sidebar.classList.remove('pop'), 1200);
+        }
+
+        function init() {
+          console.log('serviceSidebar: init');
+          triggerPop();
+          // add subtle attention animation after initial pop
+          setTimeout(()=> sidebar.classList.add('attention'), 1400);
+          // add attention animation to callout button and show badge
+          const callout = sidebar.querySelector('.callout-btn');
+          if(callout) callout.classList.add('attention');
+          // add small badge
+          if(!sidebar.querySelector('.sidebar-badge')){
+            const b = document.createElement('span');
+            b.className = 'sidebar-badge';
+            b.textContent = 'Book';
+            sidebar.appendChild(b);
+          }
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init);
+        } else {
+          init();
+        }
+
+        // Re-trigger pop when sidebar re-enters view
+        try {
+          let io = new IntersectionObserver((entries)=>{
+            entries.forEach(e=>{
+              if(e.isIntersecting){
+                triggerPop();
+              }
+            });
+          },{threshold:0.2});
+          io.observe(sidebar);
+        } catch (err) {
+          // IntersectionObserver not supported — fallback to scroll listener
+          let lastSeen = 0;
+          window.addEventListener('scroll', ()=>{
+            const rect = sidebar.getBoundingClientRect();
+            if(rect.top < window.innerHeight && rect.bottom > 0) {
+              const now = Date.now();
+              if (now - lastSeen > 2000) { triggerPop(); lastSeen = now; }
+            }
+          });
+        }
+        // Keep continuous attention on sidebar and callout
+        sidebar.classList.add('always-attention');
+        if (callout) callout.classList.add('always-attention');
+      })();
+    </script>
+
+    <footer class="footer">
+      <p>© 2026 ABC Pty Ltd. Premium rugs for every home and budget.</p>
+    </footer>
+
+    <!-- Right-corner rotating ad widget -->
+    <div id="adWidget" class="ad-widget" aria-live="polite">
+      <button class="ad-close" aria-label="Close ad">×</button>
+      <div class="ad-rotator">
+        <div class="ad-slide active">
+          <h4>Cleaning Services</h4>
+          <p>House, office & rug cleaning — professional, fast, reliable.</p>
+          <a href="https://allcleaningpurpose.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-small">Request Cleaning</a>
+        </div>
+        <div class="ad-slide">
+          <h4>Carpet Installation</h4>
+          <p>Wall-to-wall fitting, underlay & precise measuring.</p>
+          <a href="https://hipages.com.au/connect/flooringjunction" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Get Quote</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Custom Rug Modal -->
+    <div class="modal" id="customRugModal">
+      <div class="modal-content">
+        <button class="modal-close" id="closeCustomModal">&times;</button>
+        <h2>Design Your Custom Rug</h2>
+        <p class="modal-subtitle">Tell us your vision and we'll create the perfect rug for you.</p>
+        
+        <form id="customRugForm" class="custom-form">
+          <fieldset>
+            <legend>Rug Specifications</legend>
+            
+            <label>
+              Rug Size <span class="required">*</span>
+              <input type="text" name="custom-size" placeholder="e.g., 2m x 3m, 6ft x 9ft" required />
+            </label>
+
+            <label>
+              Primary Color <span class="required">*</span>
+              <input type="color" name="custom-color" value="#8B7355" required />
+            </label>
+
+            <label>
+              Rug Style <span class="required">*</span>
+              <select name="custom-style" required>
+                <option value="">Select a style</option>
+                <option value="persian">Persian / Oriental</option>
+                <option value="modern">Modern / Geometric</option>
+                <option value="bohemian">Bohemian / Eclectic</option>
+                <option value="minimalist">Minimalist / Contemporary</option>
+                <option value="traditional">Traditional / Floral</option>
+                <option value="abstract">Abstract / Artistic</option>
+                <option value="any">Any Style</option>
+              </select>
+            </label>
+
+            <label>
+              Material Preference <span class="required">*</span>
+              <select name="custom-material" required>
+                <option value="">Select material</option>
+                <option value="wool">Wool (Premium)</option>
+                <option value="cotton">Cotton (Affordable)</option>
+                <option value="silk-blend">Silk Blend (Luxury)</option>
+                <option value="synthetic">Synthetic (Durable)</option>
+              </select>
+            </label>
+
+            <label>
+              Budget Range <span class="required">*</span>
+              <select name="custom-budget" required>
+                <option value="">Select budget range</option>
+                <option value="budget">Budget-Friendly ($150-$400)</option>
+                <option value="mid">Mid-Range ($400-$1,000)</option>
+                <option value="premium">Premium ($1,000-$2,500)</option>
+                <option value="luxury">Luxury ($2,500+)</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your Requirements</legend>
+            
+            <label>
+              Design Details & Special Requests
+              <textarea name="custom-details" rows="4" placeholder="Describe your vision: colors, patterns, patterns to avoid, specific motifs, room type, etc..."></textarea>
+            </label>
+
+            <label>
+              Do you have a reference image or inspiration? <span class="optional">(optional)</span>
+              <input type="url" name="custom-reference" placeholder="Link to image or Pinterest board (optional)" />
+            </label>
+          </fieldset>
+
+          <div class="custom-pricing">
+            <p><strong>Base Price:</strong> <span id="customBasePrice">AUD $500</span></p>
+            <p class="pricing-note">Final price will be quoted after review of your specifications</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Add Custom Rug to Cart</button>
+          <div id="customFormMessage" class="form-message"></div>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      // Cart management
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      const DELIVERY_COSTS = { standard: 15, express: 35, pickup: 0 };
+      const CURRENCY = 'AUD';
+
+      // Initialize
+      document.addEventListener('DOMContentLoaded', function() {
+        updateCartCount();
+        updateCartDisplay();
+        setupAddToCartButtons();
+        setupCheckoutForm();
+        setupDeliveryOptions();
+        setupEnquiryForm();
+      });
+
+      // Smooth navigation
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href !== '#' && document.querySelector(href)) {
+            e.preventDefault();
+            document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Add to cart functionality
+      function setupAddToCartButtons() {
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+          btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const product = this.dataset.product;
+            const name = this.dataset.name;
+            const price = parseFloat(this.dataset.price);
+            const qtyInput = document.querySelector(`.qty-input[data-product="${product}"]`);
+            const qty = parseInt(qtyInput.value) || 1;
+
+            // Add to cart
+            const existingItem = cart.find(item => item.product === product);
+            if (existingItem) {
+              existingItem.qty += qty;
+            } else {
+              cart.push({ product, name, price, qty });
+            }
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartCount();
+            updateCartDisplay();
+            qtyInput.value = 1;
+
+            // Show feedback
+            const originalText = this.textContent;
+            this.textContent = '✓ Added!';
+            setTimeout(() => { this.textContent = originalText; }, 1500);
+          });
+        });
+      }
+
+      // Update cart count badge
+      function updateCartCount() {
+        const count = cart.reduce((sum, item) => sum + item.qty, 0);
+        document.getElementById('cartCount').textContent = count;
+      }
+
+      // Update cart display in checkout
+      function updateCartDisplay() {
+        const listEl = document.getElementById('cartItemsList');
+        const subtotalEl = document.getElementById('subtotal');
+        const totalEl = document.getElementById('total');
+        const payAmountEl = document.getElementById('payAmount');
+
+        if (cart.length === 0) {
+          listEl.innerHTML = '<p style="color: var(--muted); padding: 1rem 0;">Your cart is empty</p>';
+          subtotalEl.textContent = 'AUD $0.00';
+          totalEl.textContent = 'AUD $0.00';
+          payAmountEl.textContent = 'AUD $0.00';
+          return;
+        }
+
+        let subtotal = 0;
+        listEl.innerHTML = cart.map((item, idx) => {
+          const itemTotal = item.price * item.qty;
+          subtotal += itemTotal;
+          return `
+            <div class="cart-item">
+              <div class="item-info">
+                <p class="item-name">${item.name}</p>
+                <p class="item-price">AUD $${item.price.toFixed(2)} × ${item.qty}</p>
+              </div>
+              <div class="item-total">AUD $${itemTotal.toFixed(2)}</div>
+              <button type="button" class="remove-btn" onclick="removeFromCart(${idx})">Remove</button>
+            </div>
+          `;
+        }).join('');
+
+        updateCartTotals(subtotal);
+      }
+
+      // Remove from cart
+      function removeFromCart(idx) {
+        cart.splice(idx, 1);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        updateCartCount();
+        updateCartDisplay();
+      }
+
+      // Setup delivery options
+      function setupDeliveryOptions() {
+        document.querySelectorAll('input[name="delivery"]').forEach(radio => {
+          radio.addEventListener('change', function() {
+            updateCartTotals();
+          });
+        });
+      }
+
+      // Update totals based on delivery
+      function updateCartTotals(subtotal) {
+        if (subtotal === undefined) {
+          subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+        }
+
+        const deliveryMethod = document.querySelector('input[name="delivery"]:checked').value;
+        const deliveryFee = DELIVERY_COSTS[deliveryMethod];
+        const total = subtotal + deliveryFee;
+
+        document.getElementById('subtotal').textContent = `AUD $${subtotal.toFixed(2)}`;
+        document.getElementById('deliveryFee').textContent = `AUD $${deliveryFee.toFixed(2)}`;
+        document.getElementById('total').textContent = `AUD $${total.toFixed(2)}`;
+        document.getElementById('payAmount').textContent = `AUD $${total.toFixed(2)}`;
+      }
+
+      // Setup checkout form
+      function setupCheckoutForm() {
+        const form = document.getElementById('checkoutForm');
+        if (!form) return;
+
+        // Initialize Stripe
+        const stripe = Stripe('pk_test_51234567890abcdef'); // Placeholder - get from environment
+        const elements = stripe.elements();
+        const cardElement = elements.create('card', {
+          style: {
+            base: { fontSize: '16px', fontFamily: 'inherit', color: '#424242' }
+          }
+        });
+
+        const cardContainer = document.getElementById('card-element');
+        if (cardContainer) {
+          cardElement.mount(cardContainer);
+
+          cardElement.on('change', function(event) {
+            const displayError = document.getElementById('card-errors');
+            if (event.error) {
+              displayError.textContent = event.error.message;
+              displayError.style.display = 'block';
+            } else {
+              displayError.textContent = '';
+              displayError.style.display = 'none';
+            }
+          });
+        }
+
+        form.addEventListener('submit', async function(e) {
+          e.preventDefault();
+
+          if (cart.length === 0) {
+            showMessage('Your cart is empty. Please add items before checking out.', 'error');
+            return;
+          }
+
+          // Validate form
+          if (!form.checkValidity()) {
+            showMessage('Please fill in all required fields.', 'error');
+            return;
+          }
+
+          const submitBtn = form.querySelector('button[type="submit"]');
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Processing...';
+
+          try {
+            // For demo: show success without actual Stripe integration
+            // In production, create payment intent on backend and confirm with Stripe
+            const total = cart.reduce((sum, item) => sum + (item.price * item.qty), 0) + DELIVERY_COSTS[document.querySelector('input[name="delivery"]:checked').value];
+            
+            // Simulate payment processing
+            await new Promise(resolve => setTimeout(resolve, 2000));
+
+            // Success
+            const orderData = {
+              items: cart,
+              delivery: document.querySelector('input[name="delivery"]:checked').value,
+              customer: {
+                name: form.fullname.value,
+                email: form.email.value,
+                phone: form.phone.value,
+                address: form.address.value,
+                suburb: form.suburb.value,
+                state: form.state.value,
+                postcode: form.postcode.value
+              },
+              total: total,
+              timestamp: new Date().toISOString()
+            };
+
+            // Store order and clear cart
+            localStorage.setItem('lastOrder', JSON.stringify(orderData));
+            cart = [];
+            localStorage.removeItem('cart');
+            updateCartCount();
+
+            showMessage(`✓ Order successful! Order ID: ${Math.random().toString(36).substr(2, 9).toUpperCase()}. We'll send confirmation to ${form.email.value}`, 'success');
+            form.reset();
+            updateCartDisplay();
+            
+            // Scroll to confirmation
+            setTimeout(() => {
+              document.querySelector('.checkout').scrollIntoView({ behavior: 'smooth' });
+            }, 500);
+          } catch (error) {
+            showMessage('Payment failed. Please try again.', 'error');
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = `Pay AUD $${(cart.reduce((sum, item) => sum + (item.price * item.qty), 0) + DELIVERY_COSTS[document.querySelector('input[name="delivery"]:checked').value]).toFixed(2)}`;
+          }
+        });
+      }
+
+      // Ad widget rotator
+      (function(){
+        const widget = document.getElementById('adWidget');
+        if(!widget) return;
+        // Respect if user closed before
+        if(localStorage.getItem('adWidgetClosed')) { widget.style.display = 'none'; return; }
+
+        const slides = widget.querySelectorAll('.ad-slide');
+        let idx = 0;
+        function show(i){
+          slides.forEach((s, j)=> s.classList.toggle('active', j===i));
+        }
+        show(idx);
+        widget.classList.add('attention');
+
+        let timer = setInterval(()=>{
+          idx = (idx + 1) % slides.length;
+          show(idx);
+        }, 5000);
+
+        widget.addEventListener('mouseenter', ()=>{ clearInterval(timer); widget.classList.remove('attention'); });
+        widget.addEventListener('mouseleave', ()=>{ if(!timer) timer = setInterval(()=>{ idx = (idx + 1) % slides.length; show(idx); }, 5000); widget.classList.add('attention'); });
+
+        const closeBtn = widget.querySelector('.ad-close');
+        closeBtn.addEventListener('click', ()=>{ widget.style.display = 'none'; localStorage.setItem('adWidgetClosed','1'); });
+      })();
+
+      function showMessage(msg, type) {
+        const el = document.getElementById('checkoutMessage');
+        el.textContent = msg;
+        el.className = `form-message ${type}`;
+        el.style.display = 'block';
+        if (type === 'success') {
+          setTimeout(() => { el.style.display = 'none'; }, 5000);
+        }
+      }
+
+      function setupEnquiryForm() {
+        const form = document.getElementById('generalEnquiryForm');
+        if (!form) return;
+
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+
+          const name = this.name.value.trim();
+          const email = this.email.value.trim();
+          const subject = this.subject.value;
+          const message = this.message.value.trim();
+          const enquiryMessage = document.getElementById('enquiryMessage');
+
+          if (!name || !email || !subject || !message) {
+            enquiryMessage.textContent = 'Please fill in all required fields.';
+            enquiryMessage.className = 'form-message error';
+            enquiryMessage.style.display = 'block';
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            enquiryMessage.textContent = 'Please enter a valid email address.';
+            enquiryMessage.className = 'form-message error';
+            enquiryMessage.style.display = 'block';
+            return;
+          }
+
+          enquiryMessage.textContent = 'Thank you! We will reply to your enquiry shortly.';
+          enquiryMessage.className = 'form-message success';
+          enquiryMessage.style.display = 'block';
+          this.reset();
+        });
+      }
+
+      // Custom Rug functionality
+      function setupCustomRug() {
+        const customBtn = document.getElementById('customRugBtn');
+        const modal = document.getElementById('customRugModal');
+        const closeBtn = document.getElementById('closeCustomModal');
+        const customForm = document.getElementById('customRugForm');
+
+        if (!customBtn) return;
+
+        // Open modal
+        customBtn.addEventListener('click', function() {
+          modal.style.display = 'flex';
+        });
+
+        // Close modal
+        closeBtn.addEventListener('click', function() {
+          modal.style.display = 'none';
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(event) {
+          if (event.target === modal) {
+            modal.style.display = 'none';
+          }
+        });
+
+        // Handle custom form submission
+        customForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+
+          const size = this['custom-size'].value.trim();
+          const color = this['custom-color'].value;
+          const style = this['custom-style'].value;
+          const material = this['custom-material'].value;
+          const budget = this['custom-budget'].value;
+          const details = this['custom-details'].value.trim();
+
+          if (!size || !style || !material || !budget) {
+            showCustomMessage('Please fill in all required fields.', 'error');
+            return;
+          }
+
+          // Map budget to price
+          const budgetPrices = {
+            'budget': 300,
+            'mid': 750,
+            'premium': 1750,
+            'luxury': 3000
+          };
+
+          const customPrice = budgetPrices[budget] || 500;
+          const customName = `Custom ${style.charAt(0).toUpperCase() + style.slice(1)} Rug - ${size}`;
+
+          // Create custom rug object with specifications
+          const customRug = {
+            product: 'custom-' + Math.random().toString(36).substr(2, 9),
+            name: customName,
+            price: customPrice,
+            qty: 1,
+            isCustom: true,
+            specs: {
+              size: size,
+              color: color,
+              style: style,
+              material: material,
+              budget: budget,
+              details: details
+            }
+          };
+
+          // Add to cart
+          cart.push(customRug);
+          localStorage.setItem('cart', JSON.stringify(cart));
+          updateCartCount();
+          updateCartDisplay();
+
+          // Success message
+          showCustomMessage(`✓ Custom rug added to cart! (${customName} - AUD $${customPrice})`, 'success');
+          this.reset();
+          this['custom-color'].value = '#8B7355';
+          
+          // Close modal after 1.5s
+          setTimeout(() => {
+            modal.style.display = 'none';
+          }, 1500);
+        });
+      }
+
+      function showCustomMessage(msg, type) {
+        const el = document.getElementById('customFormMessage');
+        el.textContent = msg;
+        el.className = `form-message ${type}`;
+        el.style.display = 'block';
+        if (type === 'success') {
+          setTimeout(() => { el.style.display = 'none'; }, 3000);
+        }
+      }
+
+      // Initialize custom rug on page load
+      document.addEventListener('DOMContentLoaded', function() {
+        setupCustomRug();
+      });
+    </script>
+  </body>
+</html>
